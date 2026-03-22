@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying CDFQuant paper and this code release."
+title: "CDFQuant"
+abstract: "Reference implementation of simplex-preserving post-softmax quantization for Transformer attention."
+license: "MIT"
+authors:
+  - family-names: "Cui"
+    given-names: "Xinjie"
+  - family-names: "He"
+    given-names: "Xiongwei"
+keywords:
+  - "transformers"
+  - "quantization"
+  - "vision transformers"
+  - "speech commands"
+date-released: 2026-03-22

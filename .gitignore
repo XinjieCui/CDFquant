@@ -1,0 +1,41 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+
+# Datasets, checkpoints, and experiment outputs
+data/
+weights/
+outputs/
+artifacts/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Logs and ad-hoc reports
+*.log
+*.out
+*.err
+*.tmp
+recheck_*.txt
+
+# Generated figures and benchmark artifacts
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.csv
+
+# Third-party baseline repos kept local for reproduction
+FQ-ViT/
+RepQ-ViT/
+AdaLog/
+AGQB-ViT/
+APHQ-ViT/
+PTQ4ViT/
+ast_repo/
